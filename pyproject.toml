@@ -1,0 +1,4 @@
+[project]
+name = "zilul"
+version = "0.1.0"
+description = "zilul: compact net utility for srv record (python)"
